@@ -25,10 +25,10 @@ table {
 th, td {
   text-align: left;
   padding: 12px;
-  border: 1px solid #ddd;
+  border: 3px solid #b80a0a;
 }
 
 th {
-  background: #171717;
+  background: #a6f318;
   color: white;
 }
