@@ -12,7 +12,7 @@ interface Alumno {
   standalone: true,
   template: `
     <main>
-      <h1>Listado de alumnos</h1>
+      <h1>Listado de alumnas </h1>
       <p>{{ estado() }}</p>
 
       <table>

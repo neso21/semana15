@@ -13,7 +13,7 @@ main {
 
 h1 {
   border-bottom: 5px solid #ffc000;
-  padding-bottom: 10px;
+  padding-bottom: 18px;
 }
 
 table {
@@ -29,6 +29,6 @@ th, td {
 }
 
 th {
-  background: #a6f318;
-  color: white;
+  background: #0930e0;
+  color: rgb(243, 13, 13);
 }
